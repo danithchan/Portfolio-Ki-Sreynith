@@ -239,7 +239,7 @@ export default function Contact() {
         <Reveal delayMs={400}>
           <div className="mt-8 flex justify-center">
             <a
-              href="/CV.pdf"
+              href="/resume.pdf"
               download
               className="
                 group inline-flex items-center justify-center gap-2

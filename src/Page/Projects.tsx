@@ -29,9 +29,9 @@ const projects: Project[] = [
       "PostgreSQL",
       "Prisma",
     ],
-    demoUrl: "#",
+    demoUrl: "https://aura-gift-weld.vercel.app/",
     codeUrl: "#",
-    demoLabel: "Coming Soon",
+    demoLabel: "View Live Site",
   },
   {
     title: "JUL NOW",
@@ -66,23 +66,50 @@ const projects: Project[] = [
     codeUrl: "#",
     demoLabel: "View Project",
   },
-  // {
-  //   title: "Student Room Rental Management System",
-  //   badge: "FEATURED PROJECT",
-  //   description:
-  //     "A full-stack room rental management system built with React, Express.js, PostgreSQL, and Prisma ORM. Features include authentication, room management, dashboards, responsive UI, and secure backend APIs.",
-  //   tags: [
-  //     "React",
-  //     "TypeScript",
-  //     "Tailwind CSS",
-  //     "Express.js",
-  //     "PostgreSQL",
-  //     "Prisma",
-  //   ],
-  //   demoUrl: "https://room-rental-project-gamma.vercel.app/",
-  //   codeUrl: "https://github.com/danithchan/Room-Rental-Project",
-  //   demoLabel: "Live Demo",
-  // },
+{
+  title: "ISA Assignment",
+  badge: "ACADEMIC PROJECT",
+  description:
+    "A desktop application developed as part of the Instruction Set Architecture (ISA) assignment. It includes staff and supplier information management with features for adding, updating, deleting, searching, and managing records.",
+  tags: [
+    "Desktop Application",
+    "CRUD Operations",
+    "Database Management",
+  ],
+  demoUrl: "/ISA_Report.pdf",
+  codeUrl: "#",
+  demoLabel: "View Project",
+},
+{
+  title: "Perfume Store",
+  badge: "WEB PROJECT",
+  description:
+    "A simple perfume e-commerce website built to showcase fragrance products and provide a user-friendly online shopping experience with a clean and responsive design.",
+  tags: [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "Bootstrap",
+  ],
+  demoUrl: "https://danithchan.github.io/perfume-store/",
+  codeUrl: "https://github.com/danithchan/perfume-store",
+  demoLabel: "View Live Site",
+},
+{
+  title: "MINISYSTEM COFFEE POS",
+  badge: "WEB APPLICATION",
+  description:
+    "A coffee shop Point of Sale (POS) system designed to manage customer orders, process cash and ABA payments, track sales records, monitor revenue, and manage menu items through a simple dashboard.",
+  tags: [
+    "POS System",
+    "Order Management",
+    "Sales Dashboard",
+    "Payment Management",
+  ],
+  demoUrl: "https://danithchan.github.io/minisystem_coffee/",
+  codeUrl: "https://github.com/danithchan/minisystem_coffee",
+  demoLabel: "View Live Site",
+},
 ];
 
 /* ───────────────────────── STYLES & KEYFRAMES ───────────────────────── */
@@ -768,6 +795,9 @@ const visuals: Record<string, ReactNode> = {
   Chiro: <AppMockup />,
   "JUL NOW": <AppMockup />,
   "Delivery Drone": <DroneMockup />,
+  "ISA Assignment": <AppMockup />,
+  "Perfume Store": <AppMockup />,
+  "MINISYSTEM COFFEE POS": <AppMockup />,
   "Student Room Rental Management System": <AppMockup />,
 };
 
