@@ -334,7 +334,7 @@ export default function Home() {
               <span className="absolute inline-flex size-full animate-ping rounded-full bg-white opacity-75" />
               <span className="relative inline-flex size-2 rounded-full bg-white" />
             </span>
-            <span>Available for Internship Opportunities</span>
+            <span>Currently Seeking a Web Developer Internship</span>
           </motion.div>
 
           <motion.p

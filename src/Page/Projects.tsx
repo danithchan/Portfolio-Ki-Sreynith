@@ -797,7 +797,7 @@ const visuals: Record<string, ReactNode> = {
   "Delivery Drone": <DroneMockup />,
   "ISA Assignment": <AppMockup />,
   "Perfume Store": <AppMockup />,
-  "MINISYSTEM COFFEE POS": <AppMockup />,
+  "MINISYSTEM COFFEE  POS": <AppMockup />,
   "Student Room Rental Management System": <AppMockup />,
 };
 
